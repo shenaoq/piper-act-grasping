@@ -1,0 +1,54 @@
+# 数据集与模型权重（体积大，不入库）
+data/
+catch_50ep/
+dataset_backup/
+*.tar.gz
+*.tar
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+
+# 视频与演示素材
+*.mp4
+*.avi
+*.mov
+
+# 汇报文档
+*.pptx
+*.docx
+*.pdf
+
+# 日志与临时输出
+*.log
+*.txt
+!requirements.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+envs/
+
+# 虚拟机与镜像
+iso/
+vm/Ubuntu2204/
+vm/lerobot/
+vm/out/
+*.vmdk
+*.iso
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp

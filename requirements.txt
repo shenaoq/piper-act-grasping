@@ -1,0 +1,18 @@
+# ===== 通用 =====
+numpy==1.26.0
+
+# ===== Windows 宿主机（相机推流）=====
+pyrealsense2>=2.54.0
+opencv-python>=4.8.0
+
+# ===== 虚拟机（采集与推理）=====
+python-can>=4.3.0
+piper_sdk==0.7.0a1
+torch==2.4.1
+torchvision==0.16.1
+
+# ===== 云端训练（AutoDL，CUDA 版 torch 单独安装）=====
+# 版本必须锁定，否则触发连锁不兼容，详见 docs/05-troubleshooting.md
+datasets==2.19.0
+pyarrow==15.0.2
+# av            # 从 pyproject.toml 移除后单独安装：pip install av
